@@ -9,8 +9,8 @@ import tiktoken
 from functools import partial
 from torch.utils.data import DataLoader
 from gpt_download import download_and_load_gpt2
-from GPT_style_LLM import GPTModel, load_weights_into_gpt, generate, text_to_token_ids, token_ids_to_text
-from GPT_style_LLM import generate_and_print_sample, plot_losses,evaluate_model
+from Labs.GPT_style_LLM import GPTModel, load_weights_into_gpt, generate, text_to_token_ids, token_ids_to_text
+from Labs.GPT_style_LLM import generate_and_print_sample, plot_losses,evaluate_model
 from tqdm import tqdm
 
 
